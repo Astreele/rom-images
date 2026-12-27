@@ -1,0 +1,9 @@
+ota-property-files=metadata:69:327,metadata.pb:464:208                 
+ota-required-cache=0
+ota-type=BLOCK
+post-build=samsung/a52sxqxx/a52sxq:11/RP1A.200720.012/A528BXXSBGYI4:user/release-keys
+post-build-incremental=1795761879
+post-sdk-level=37
+post-security-patch-level=2026-11-01
+post-timestamp=1795761879
+pre-device=a52sxq
